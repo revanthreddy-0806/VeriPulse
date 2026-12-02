@@ -1,10 +1,10 @@
-# IOMP: Machine Learning Fake News Detection System
+# VeriPulse: Machine Learning Fake News Detection System
 
 A complete machine learning project for detecting fake news, featuring training pipelines, batch prediction, and an interactive Streamlit application.
 
 ## Overview
 
-IOMP (Identify Online Misinformation Project) provides an end-to-end machine learning system for detecting fake news articles. The system encompasses the full ML lifecycle: from data loading and preprocessing to model training with scikit-learn, batch inference via command-line, and interactive analysis through a Streamlit web interface. Trained models and vectorizers are persisted as pickle files for reuse.
+VeriPulse provides an end-to-end machine learning system for detecting fake news articles. The system encompasses the full ML lifecycle: from data loading and preprocessing to model training with scikit-learn, batch inference via command-line, and interactive analysis through a Streamlit web interface. Trained models and vectorizers are persisted as pickle files for reuse.
 
 ## Key Features
 
@@ -34,7 +34,7 @@ IOMP (Identify Online Misinformation Project) provides an end-to-end machine lea
 ## Architecture / Folder Structure
 
 ```
-IOMP/
+VeriPulse/
 ├── README.md              # This file
 ├── train_model.py         # ML training pipeline with Logistic Regression + TF-IDF
 ├── batch_predict.py       # Command-line batch prediction tool
@@ -60,8 +60,8 @@ IOMP/
 
 ```bash
 # Clone the repository
-git clone https://github.com/revanthreddy-0806/IOMP.git
-cd IOMP
+git clone https://github.com/revanthreddy-0806/VeriPulse.git
+cd VeriPulse
 
 # Create and activate virtual environment
 python -m venv venv
